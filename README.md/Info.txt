@@ -1,0 +1,57 @@
+README: Global Superstore Sales Financial Analysis
+
+📊 Project Overview
+This repository contains a comprehensive data analysis project that visualizes the Global Superstore dataset using Power BI. The project’s goal is to transform raw sales and profit data into an interactive dashboard, providing key insights into the company's financial performance, geographical strengths, and product profitability.
+
+🛠️ Tools Used
+Power BI Desktop: The primary tool used for data cleaning, modeling, and visualization.
+
+DAX (Data Analysis Expressions): Used to create custom measures and calculated columns for advanced analysis.
+
+Power Query Editor: Utilized for the initial data preparation and cleaning (ETL process).
+
+📝 Process
+The project followed a structured data analysis workflow to ensure a reliable and accurate final product.
+
+1. Data Preparation & Cleaning
+The raw data was loaded into the Power Query Editor to be cleaned and shaped. Key steps included:
+
+Promoting Headers: The first row of the dataset was correctly identified and set as the column headers.
+
+Data Type Correction: Columns such as Sales, Profit, Quantity, and Order Date were converted to their correct data types (Decimal Number and Date, respectively).
+
+Removing Redundancy: Unnecessary columns like 记录数 and Market2 were removed to streamline the dataset and improve performance.
+
+2. Data Modeling
+A robust data model was established to enable powerful and accurate time-based analysis.
+
+Date Table: A dedicated DateTable was created using DAX to serve as a central source for all date-related filtering and calculations.
+
+Cardinality: A one-to-many (1:*) relationship was established between the DateTable and the Global Superstore table, linking the Date column to the Order Date column.
+
+3. Measures & Metrics
+A set of key performance indicators (KPIs) were created as DAX measures to provide an in-depth view of the business.
+
+Total Sales: SUM('Global Superstore'[Sales])
+
+Total Profit: SUM('Global Superstore'[Profit])
+
+Profit Margin: DIVIDE([Total Profit], [Total Sales])
+
+Total Quantity: SUM('Global Superstore'[Quantity])
+
+📊 Dashboard & Key Insights
+The Power BI dashboard is designed to be interactive, allowing users to explore different aspects of the business. The dashboard addresses key business questions through the following visuals:
+
+1. Financial Performance
+Cards: Prominent cards display the high-level metrics of Total Sales, Total Profit, and Profit Margin for a quick executive summary.
+
+Time Series Analysis: A line chart visualizes the trends of Total Sales and Total Profit over time, revealing seasonal patterns and overall business growth.
+
+2. Geographical Analysis
+Map Visual: A map shows Total Sales by Country, providing a clear visual representation of global performance and identifying key markets.
+
+3. Product Insights
+Bar/Column Charts: Charts are used to compare Total Sales by Category and Sub-Category, highlighting the top-performing and most profitable product lines.
+
+The project successfully translates complex data into a clear and actionable dashboard, serving as a powerful tool for strategic decision-making.
